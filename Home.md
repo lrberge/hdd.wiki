@@ -1,6 +1,6 @@
 <a href="https://cran.r-project.org/web/checks/check_results_hdd.html"><img src="https://cranchecks.info/badges/flavor/release/hdd" alt="CRAN status"></a>
 <a href="https://cran.r-project.org/web/packages/hdd/index.html"><img src="http://www.r-pkg.org/badges/version/hdd" alt="Version"> </a>
-<a href="https://www.rdocumentation.org/trends"> <img src="https://cranlogs.r-pkg.org/badges/hdd" alt = "Downloads"> </a>
+<a href="https://ipub.com/dev-corner/apps/r-package-downloads/"> <img src="https://cranlogs.r-pkg.org/badges/hdd" alt = "Downloads"> </a>
 
 Say you're a `R` user and have this 150GB text file containing a great data set, critical for your research. This too large for memory file can hardly be worked with in `R` and you don't want to invest time into a data base management system. Scratching your head, you're wondering what to do... That's when the package `hdd` kicks in!
 
